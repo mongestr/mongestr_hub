@@ -1,0 +1,9 @@
+[submodule "projects/learning_logs"]
+	path = projects/learning_logs
+	url = https://github.com/mongestr/learning_logs.git
+[submodule "projects/task_manager"]
+	path = projects/task_manager
+	url = https://github.com/mongestr/task_manager.git
+[submodule "projects/blog"]
+	path = projects/blog
+	url = https://github.com/mongestr/blog.git
